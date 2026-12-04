@@ -1,0 +1,35 @@
+/* CSS Document */
+*{padding: 3px;}
+
+body{background: #FF3A54;}
+
+.formulario{width: 1000px; border-radius: 40px;}
+
+.completa{font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif"; color: #F9F4DF;
+padding-left: 20px;}
+
+.info{font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif"; color: #FF3A54;font-size: 25px;}
+
+.envio{font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif"; color: #FF3A54;font-size: 25px;}
+
+#volver{box-sizing: border-box;
+background-color: #F9F4DF;
+width: 250px;
+height: 100px;
+border-radius: 40px;
+font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", "DejaVu Sans", Verdana, "sans-serif";
+color: #FF3A54;
+font-size: 26px;
+text-align: center;
+position: relative;
+top: -910px;
+left: 1160px;
+text-decoration: none;}
+
+aside img{width: 400px;
+position: relative;
+top: -800px;
+left: 1090px;}
+
+#volverref{text-decoration: none;}
+

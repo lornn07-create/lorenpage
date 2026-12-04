@@ -1,0 +1,76 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Hacer pédido</title>
+<link href="hacerpedido.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+	<section>
+	<article class="completa"> 
+	<h2>Completa este formulario para realizar un envío:</h2>
+	</article>
+</section>
+	
+<section>
+	<div class="formulario" style="background: #F9F4DF;padding: 20px;border: #FF3A54 5px solid">
+	<form action="mailto:l.familia8@unapec.edu.do" method="post" enctype="text/plain">
+		
+	<h1 class="info">Información del cliente</h1>
+		
+	<p class="nombre"><label for="Nombre">Nombre</label>
+		<input type="text" id="Nombre" name="Nombre" size="30" placeholder="Escribe tu nombre completo aquí">
+		</p>
+		<p class="correo"><label for="Correo">Correo</label>
+		<input type="email" id="Correo" name="Correo" size="25" placeholder="Escribe tu correo aquí" required>
+		</p>
+		<p class="celular"><label for="Celular">Celular</label>
+		<input type="tel" id="Celular" name="Celular" size="9" placeholder="809-000-0000" required>
+		</p>
+		
+		<h1 class="envio">Detalles de envío</h1>
+		
+		<p class="recibe"><label for="¿Quién recibe?">¿Quién recibe?</label>
+		<input type="text" id="¿Quién recibe?" name="¿Quién recibe?" size="30">
+		</p>
+		<p class="envia"><label for="¿Quién envía?">¿Quién envía?</label>
+		<input type="text" id="¿Quién envía?" name="¿Quién envía?" size="30">
+		</p>
+		<p class="fecha"><label for="Fecha de entrega">Fecha de entrega</label>
+		<input type="date" id="Fecha de entrega" name="Fecha de entrega" size="30">
+		</p>
+		<p class="direccion"><label for="Dirección completa">Dirección completa</label>
+		<input type="text" id="Dirección completa" name="Dirección completa" size="45" required>
+		</p>
+		<p class="pago"><label for="seleccioneformadepago">Seleccione forma de pago</label>
+		<select name="Seleccione forma de pago" id="Seleccione forma de pago">
+		<option value="Contra entrega">Contra entrega</option>
+		<option value="Paypal Express">Papypal Express</option>
+		<option value="Transferencia">Transferencia</option>
+		</select>
+		</p>
+		<p class="mensaje">Mensaje</p>
+		<p>
+		<textarea class="escriba" rows="5" placeholder="Escriba el mensaje para la tarjeta" maxlength="200" id="Mensaje"></textarea>	
+		</p>
+		<p class="notas">Notas para la orden</p>
+		<p>
+		<textarea class="escriba2" rows="5" placeholder="Escriba las notas para su orden" id="notas para la oden"></textarea>	
+		</p>
+		<p class="botones">
+		<button type="submit">Enviar</button>
+		<button type="reset">Borrar</button>
+		<button type="button">Guardar</button>
+		</p>
+	</form>
+	</div>
+	<a href="ExamenFinal.html" id="volverref"><div id="volver">
+	<p>Volver al inicio</p>	
+	</div></a>
+	</section>
+	
+	<aside><img class="gif" src="Imagenes/gifs_corporativo3.gif" alt="gif"></aside>
+	
+</body>
+</html>
